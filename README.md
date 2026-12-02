@@ -1,5 +1,7 @@
 <div align="center">
 
+<img src="assets/logo.svg" alt="Figma Agent Bridge logo: a bridge carrying dots in the Figma colours" width="320">
+
 # Figma Agent Bridge
 
 **Run scripts in the open Figma file from your terminal, or from an AI agent.**<br>
